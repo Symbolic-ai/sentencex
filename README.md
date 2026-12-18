@@ -11,6 +11,12 @@
 
 A sentence segmentation library written in Rust language with wide language support optimized for speed and utility.
 
+> **Symbolic fork.** The branch `symbolic/v0.1.39` is upstream's 0.1.39 release
+> (`0c6ac9e`) plus one commit, "Remove quadratic scans from sentence boundary
+> detection". It gives the same boundaries in less time on long texts. Symbolic
+> pins this branch by commit until the change is offered upstream and released.
+> Never force-push it: a pinned commit must stay fetchable.
+
 ## Bindings
 
 Besides native Rust, bindings for the following programming languages are available:
